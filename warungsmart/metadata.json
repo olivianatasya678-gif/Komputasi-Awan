@@ -1,0 +1,6 @@
+{
+  "name": "WarungSmart",
+  "description": "Sistem Omnichannel Inventory & Customer Review Tracker untuk UMKM Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
